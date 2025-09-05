@@ -18,12 +18,12 @@ let timeLeft = 30;
 // =================================================
 const questions = [
     {
-        question: '반사망원경에서 보이는 상은 무엇인가?',
+        question: '반사망원경에서 쓰이는 렌즈로 옳은 것은?',
         answers: [
-            { text: '실상-정립', correct: false },
-            { text: '허상-도립', correct: false },
-            { text: '실상-도립', correct: false },
-            { text: '허상-정립', correct: true }
+            { text: '오목 렌즈', correct: false },
+            { text: '볼록 렌즈', correct: false },
+            { text: '아포크로매틱 렌즈', correct: false },
+            { text: '거울만 존재', correct: true }
         ]
     },
     {
